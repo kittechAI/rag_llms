@@ -1,0 +1,32 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local Python environments and generated cache
+myenv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Research materials, extracted text, local databases and exports
+data/
+db/
+vectorstore/
+vectorstore_chroma/
+*.pdf
+*.csv
+*.sqlite*
+*.local.ipynb
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
