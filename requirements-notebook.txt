@@ -1,0 +1,5 @@
+langchain==1.6.0
+langchain-classic==1.1.0
+python-dotenv==1.2.4
+ipykernel==7.4.0
+notebook
